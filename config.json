@@ -1,0 +1,16 @@
+{
+  "trading_enabled": true,
+  "channel_ids": [
+    "@cointelegraph",
+    "@CryptoPotato",
+    "-3365306099",
+    "-1003365306099"
+  ],
+  "risk_pct": 1.0,
+  "breakeven_after_tp1": true,
+  "category": "linear",
+  "fill_timeout_sec": 90,
+  "fallback_to_market": true,
+  "order_type": "limit_mid",
+  "demo_mode": true
+}

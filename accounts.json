@@ -1,0 +1,10 @@
+{
+  "accounts": [
+    {
+      "label": "mylabel",
+      "api_key": "myapikey",
+      "api_secret": "myapisecret",
+      "testnet": true
+    }
+  ]
+}

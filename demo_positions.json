@@ -1,0 +1,80 @@
+[
+  {
+    "account": "DEMO",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "qty": 0.13330000000000003,
+    "avg": 65500.0,
+    "stop": 65500.0,
+    "targets": [
+      {
+        "price": 66000.0,
+        "qty": 0.0667,
+        "filled": true
+      },
+      {
+        "price": 67000.0,
+        "qty": 0.0667,
+        "filled": false
+      },
+      {
+        "price": 68000.0,
+        "qty": 0.0667,
+        "filled": false
+      }
+    ],
+    "be_moved": true
+  },
+  {
+    "account": "DEMO",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "qty": 0.13330000000000003,
+    "avg": 65500.0,
+    "stop": 65500.0,
+    "targets": [
+      {
+        "price": 66000.0,
+        "qty": 0.0667,
+        "filled": true
+      },
+      {
+        "price": 67000.0,
+        "qty": 0.0667,
+        "filled": false
+      },
+      {
+        "price": 68000.0,
+        "qty": 0.0667,
+        "filled": false
+      }
+    ],
+    "be_moved": true
+  },
+  {
+    "account": "DEMO",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "qty": 0.2,
+    "avg": 65500.0,
+    "stop": 65000.0,
+    "targets": [
+      {
+        "price": 66000.0,
+        "qty": 0.0667,
+        "filled": false
+      },
+      {
+        "price": 67000.0,
+        "qty": 0.0667,
+        "filled": false
+      },
+      {
+        "price": 68000.0,
+        "qty": 0.0667,
+        "filled": false
+      }
+    ],
+    "be_moved": false
+  }
+]
